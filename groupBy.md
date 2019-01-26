@@ -21,4 +21,4 @@ Method groups the elements of an iterable.
 | Param       | Type                                                                                 | Description                                     |
 | ----------- | ------------------------------------------------------------------------------------ | ----------------------------------------------- |
 | keySelector | [<code>selector</code>](selector)                                                   | A function to extract the key for each element. |
-| [options]   | [<code>GroupByOptions</code>](#GroupByOptions) \| [<code>selector</code>](#selector) | Grouping settings or groups elements selector.  |
+| [options]   | [<code>GroupByOptions</code>](#GroupByOptions) \| [<code>selector</code>](selector) | Grouping settings or groups elements selector.  |
