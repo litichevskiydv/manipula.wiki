@@ -8,49 +8,49 @@ Class providing LINQ functionality
 
 - [Manipula](#Manipula)
   - _instance_
-    - [.select(selector)](select)
-    - [.selectMany(selector)](selectMany)
-    - [.where(predicate)](where)
-    - [.concat(second)](concat)
-    - [.append(element)](append)
-    - [.prepend(element)](prepend)
-    - [.skip(count)](skip)
-    - [.take(count)](take)
-    - [.skipWhile(predicate)](skipWhile)
-    - [.takeWhile(predicate)](takeWhile)
-    - [.skipLast(count)](skipLast)
-    - [.takeLast(count)](takeLast)
-    - [.reverse()](reverse)
-    - [.distinct([comparer])](distinct)
-    - [.except(second, [comparer])](except)
-    - [.intersect(second, [comparer])](intersect)
-    - [.union(second, [comparer])](union)
-    - [.groupBy(keySelector, [options])](groupBy)
-    - [.orderBy(keySelector, [compareFunction])](orderBy)
-    - [.orderByDescending(keySelector, [compareFunction])](orderByDescending)
-    - [.count([predicate])](count) : <code>number</code>
-    - [.first([predicate])](first)
-    - [.firstOrDefault([predicate])](firstOrDefault)
-    - [.last([predicate])](last)
-    - [.lastOrDefault([predicate])](lastOrDefault)
-    - [.single([predicate])](single)
-    - [.singleOrDefault([predicate])](singleOrDefault)
-    - [.any([predicate])](any) : <code>boolean</code>
+    - [.aggregate(accumulatorInitialValue, aggregateFunction)](aggregate)
     - [.all(predicate)](all) : <code>boolean</code>
+    - [.any([predicate])](any) : <code>boolean</code>
+    - [.append(element)](append)
+    - [.average([selector])](average)
+    - [.concat(second)](concat)
     - [.contains(value, [comparer])](contains) : <code>boolean</code>
-	- [.thenBy(keySelector, [compareFunction])](thenBy)
-    - [.thenByDescending(keySelector, [compareFunction])](thenByDescending)
-    - [.toArray()](toArray) : <code>Array&lt;any&gt;</code>
-    - [.toSet([comparer])](toSet) : <code>HashSet</code>
-    - [.toMap(keySelector, [options])](toMap) : <code>HashMap</code>
+    - [.count([predicate])](count) : <code>number</code>
+    - [.distinct([comparer])](distinct)
     - [.elementAt(index)](elementAt)
     - [.elementAtOrDefault(index)](elementAtOrDefault)
-    - [.aggregate(accumulatorInitialValue, aggregateFunction)](aggregate)
-    - [.min([selector])](min)
+    - [.except(second, [comparer])](except)
+    - [.first([predicate])](first)
+    - [.firstOrDefault([predicate])](firstOrDefault)
+    - [.groupBy(keySelector, [options])](groupBy)
+    - [.intersect(second, [comparer])](intersect)
+    - [.last([predicate])](last)
+    - [.lastOrDefault([predicate])](lastOrDefault)
     - [.max([selector])](max)
-    - [.sum([selector])](sum)
-    - [.average([selector])](average)
+    - [.min([selector])](min)
+    - [.orderBy(keySelector, [compareFunction])](orderBy)
+    - [.orderByDescending(keySelector, [compareFunction])](orderByDescending)
+    - [.prepend(element)](prepend)
+    - [.reverse()](reverse)
+    - [.select(selector)](select)
+    - [.selectMany(selector)](selectMany)
     - [.sequenceEqual(second, [comparer])](sequenceEqual) : <code>boolean</code>
+    - [.single([predicate])](single)
+    - [.singleOrDefault([predicate])](singleOrDefault)
+    - [.skip(count)](skip)
+    - [.skipLast(count)](skipLast)
+    - [.skipWhile(predicate)](skipWhile)
+    - [.sum([selector])](sum)
+    - [.take(count)](take)
+    - [.takeLast(count)](takeLast)
+    - [.takeWhile(predicate)](takeWhile)
+    - [.thenBy(keySelector, [compareFunction])](thenBy)
+    - [.thenByDescending(keySelector, [compareFunction])](thenByDescending)
+    - [.toArray()](toArray) : <code>Array&lt;any&gt;</code>
+    - [.toMap(keySelector, [options])](toMap) : <code>HashMap</code>
+    - [.toSet([comparer])](toSet) : <code>HashSet</code>
+    - [.union(second, [comparer])](union)
+    - [.where(predicate)](where)
   - _static_
     - [.from(source)](from)
     - [.range(start, count)](range)
