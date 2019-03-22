@@ -8,6 +8,7 @@
   - [.contains(value, [comparer])](contains)
   - [.count([predicate])](count)
   - [.distinct([comparer])](distinct)
+  - [.distinctBy(keySelector, [comparer])](distinctBy)
   - [.elementAt(index)](elementAt)
   - [.elementAtOrDefault(index)](elementAtOrDefault)
   - [.except(second, [comparer])](except)
