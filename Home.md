@@ -17,6 +17,7 @@ Class providing LINQ functionality
     - [.contains(value, [comparer])](contains) : <code>boolean</code>
     - [.count([predicate])](count) : <code>number</code>
     - [.distinct([comparer])](distinct)
+    - [.distinctBy(keySelector, [comparer])](distinctBy)
     - [.elementAt(index)](elementAt)
     - [.elementAtOrDefault(index)](elementAtOrDefault)
     - [.except(second, [comparer])](except)
