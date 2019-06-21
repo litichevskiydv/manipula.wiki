@@ -48,8 +48,11 @@ Class providing LINQ functionality
     - [.thenBy(keySelector, [compareFunction])](thenBy)
     - [.thenByDescending(keySelector, [compareFunction])](thenByDescending)
     - [.toArray()](toArray) : <code>Array&lt;any&gt;</code>
+    - [.toArrayAsync()](https://github.com/litichevskiydv/manipula/wiki/toArrayAsync) : <code>Promise&lt;Array&lt;any&gt;&gt;</code>
     - [.toMap(keySelector, [options])](toMap) : <code>HashMap</code>
+    - [.toMapAsync(keySelector, [options])](https://github.com/litichevskiydv/manipula/wiki/toMapAsync) : <code>Promise&lt;HashMap&gt;</code>
     - [.toSet([comparer])](toSet) : <code>HashSet</code>
+    - [.toSetAsync([comparer])](https://github.com/litichevskiydv/manipula/wiki/toSetAsync) : <code>Promise&lt;HashSet&gt;</code>
     - [.union(second, [comparer])](union)
     - [.where(predicate)](where)
   - _static_
