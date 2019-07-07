@@ -35,6 +35,7 @@ Class providing LINQ functionality
     - [.reverse()](reverse)
     - [.select(selector)](select)
     - [.selectMany(selector)](selectMany)
+    - [.batch(size, [resultSelector])](batch)
     - [.sequenceEqual(second, [comparer])](sequenceEqual) : <code>boolean</code>
     - [.single([predicate])](single)
     - [.singleOrDefault([predicate])](singleOrDefault)
@@ -57,5 +58,6 @@ Class providing LINQ functionality
     - [.where(predicate)](where)
   - _static_
     - [.from(source)](from)
+    - [.fromGeneratorFunction(fn, ..args)](fromGeneratorFunction)
     - [.range(start, count)](range)
     - [.repeat(element, count)](repeat)
